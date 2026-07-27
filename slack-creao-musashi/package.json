@@ -1,0 +1,26 @@
+{
+  "name": "slack-creao-musashi",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Slack slash-command bridge for the CREAO Musashi Market Radar agent.",
+  "scripts": {
+    "build": "tsc",
+    "check:config": "npm run build && node dist/check-config.js",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
